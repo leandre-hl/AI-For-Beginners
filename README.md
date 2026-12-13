@@ -15,6 +15,6 @@ Click [here](README-microsoft.md) to start on Microsoft's README.
 
 | Date | Lesson | Progress |
 |:---|---:|:---|
-| **2026-12-13** | 3 | Studied the Perceptron model, its mathematical foundations and learning algorithm. |
+| **2026-12-13** | 3 | Studied the Perceptron model, its mathematical foundations and learning algorithm and implemented a multi-class perceptron|
 | **2026-12-12** | 2 | Explored knowledge representation, ontologies and expert systems. |
 | **2026-12-11** | 1 | Set up the Python environment and prepared Jupyter notebooks in VSCodium. |
