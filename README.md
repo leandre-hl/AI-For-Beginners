@@ -15,6 +15,7 @@ Click [here](README-microsoft.md) to start on Microsoft's README.
 
 | Date | Lesson | Progress |
 |:---|---:|:---|
+| **2026-12-21** | 7 | CNN implementation
 | **2026-12-21** | 6 | Intro to computer vision, pre-processing with OpenCV |
 | **2026-12-20** | 5 | Network frameworks : tested Tensorflow and Pytorch
 | **2026-12-13** | 4 | Multi-layer Perceptron model, implementation on MNIST Data |
